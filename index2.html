@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DOM Manipulation — Part 2</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script2.js" defer></script>
+</head>
+<body>
+  <h1>DOM Manipulation Exercises</h1>
+  
+  <button onclick="window.location.href='index.html'">Back to Part 1</button>
+  <button onclick="window.location.href='todo.html'">Go to Part 3</button>
+  <section id="task-2">
+    <h2>Task 2 — Change Content</h2>
+    <p id="text-paragraph">I like writing front-end code!</p>
+    <button id="change-text-btn">Change Paragraph Text</button>
+  </section>
+
+  <hr>
+  
+  <hr>
+
+  <section id="task-3">
+    <h2>Task 3 — Change Styles</h2>
+    <div id="style-box" style="padding:16px; border:1px solid #ccc; max-width:400px;">
+      <p id="box-text">This text is inside the box. Use buttons to change style.</p>
+    </div>
+    <div style="margin-top:10px;">
+      <button id="bg-color-btn">Change Background Color</button>
+      <button id="increase-font-btn">Increase Font Size</button>
+      <button id="decrease-font-btn">Decrease Font Size</button>
+      <button id="reset-style-btn">Reset Styles</button>
+    </div>
+  </section>
+ 
+  <section id="task-4">
+    <h2>Task 4 — Creating & Removing Elements</h2>
+
+    <ul id="item-list">
+      <li>Item 1</li>
+      <li>Item 2</li>
+    </ul>
+
+    <button id="add-item-btn">Add Item</button>
+    <button id="remove-item-btn">Remove Item</button>
+  </section>
+
+  <section id="task-5">
+    <h2>Task 5 — Mouse Events</h2>
+    <div id="color-box" 
+       style="width:150px; height:150px; background-color:lightblue; border:2px solid #000;">
+    </div>
+    <p>Move your mouse over the box to change its color.</p>
+  </section>
+  
+  <hr>
+
+  <section id="task-6">
+    <h2>Task 6 — Keyboard Events</h2>
+    <input type="text" id="text-input" placeholder="Type something..." />
+    <p>Current value: <span id="display"></span></p>
+  </section>
+  
+  <hr>
+
+  <section id="task-7">
+    <h2>Task 7 — Simple Calculator</h2>
+    <input type="number" id="num1" placeholder="First number">
+    <input type="number" id="num2" placeholder="Second number">
+    <br><br>
+    <button id="add">+</button>
+    <button id="subtract">−</button>
+    <button id="multiply">×</button>
+    <button id="divide">÷</button>
+    <p>Result: <span id="calc-result"></span></p>
+  </section>
+
+</body>
+</html>
